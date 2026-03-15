@@ -1,0 +1,2 @@
+# my-seo-apps
+monorepo
